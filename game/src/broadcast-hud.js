@@ -1,6 +1,9 @@
 // broadcast-hud.js — the television layer over the ice: scorebug with end,
 // hammer and stones left, the four priced shot-call cards, power and curl
 // meters, the ice-read, shot percentages, commentary log and scope footer.
+// Layout rule learned from the first screenshots: the hammer marker sits
+// clear of the scorebug numerals and the ice-read line never runs under
+// the shot-percentage column — nothing on this layer may overlap.
 
 import { SHEET, TEAM, roundRect } from './ice-sheet-painter.js';
 import { countingStones, shotPercent, endByEndLine } from './end-scorer-hammer.js';
